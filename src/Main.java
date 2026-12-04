@@ -62,6 +62,7 @@ public class Main {
               Employee ft_employee = new FullTimeEmployee();
               while (true) {
                 System.out.print("Enter ID (Form: IDxxxx): ");
+                scanner.nextLine();
                 String id = scanner.nextLine();
 
                 if (ft_employee.setId(id)) {
@@ -70,7 +71,6 @@ public class Main {
                 }
                 System.out.println("Invalid ID! Please enter again.");
               }
-              scanner.nextLine();
 
               while (true) {
                 System.out.print("Enter name: ");
@@ -96,6 +96,7 @@ public class Main {
               Employee manager = new Manager();
               while (true) {
                 System.out.print("Enter ID (Form: IDxxxx): ");
+                scanner.nextLine();
                 String id = scanner.nextLine();
 
                 if (manager.setId(id)) {
@@ -104,7 +105,6 @@ public class Main {
                 }
                 System.out.println("Invalid ID! Please enter again.");
               }
-              scanner.nextLine();
 
               while (true) {
                 System.out.print("Enter name: ");
@@ -130,6 +130,7 @@ public class Main {
               PartTimeEmployee pt_employee = new PartTimeEmployee();
               while (true) {
                 System.out.print("Enter ID (Form: IDxxxx): ");
+                scanner.nextLine();
                 String id = scanner.nextLine();
 
                 if (pt_employee.setId(id)) {
@@ -138,7 +139,6 @@ public class Main {
                 }
                 System.out.println("Invalid ID! Please enter again.");
               }
-              scanner.nextLine();
 
               while (true) {
                 System.out.print("Enter name: ");
