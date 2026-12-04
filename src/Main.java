@@ -43,7 +43,7 @@ public class Main {
                             2. Full-time Employee - Manager.
                             3. Part-time Employee.
                             0. Exit
-                            Please enter:""");
+                            Please enter: """);
 
           int sub_input = scanner.nextInt();
 
