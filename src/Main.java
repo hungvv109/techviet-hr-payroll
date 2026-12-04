@@ -28,7 +28,7 @@ public class Main {
       while (input < 0 || input > 8) {
         System.out.println("""
                         Invalid number!
-                        Please enter again!""");
+                        Please enter again! """);
         input = scanner.nextInt();
       }
 
