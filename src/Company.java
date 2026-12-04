@@ -1,8 +1,11 @@
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.Set;
+import java.util.TreeSet;
 
 class Company {
   ArrayList<Employee> employeeList = new ArrayList<>();
+  Set<String> idList = new TreeSet<>();
 
   public double getTotalPayroll() {
     double sum = 0;
@@ -114,5 +117,17 @@ class Company {
     } else {
       System.out.println("Remove is not success. Please check ID again!");
     }
+  }
+
+  /*
+  Have ID: return false
+  No Have: True
+   */
+  public boolean checkDuplicateId(String id) {
+    if (idList.contains(id)) {
+      return false;
+    }
+    idList.add(id);
+    return true;
   }
 }

@@ -60,28 +60,9 @@ public class Main {
               break;
             case 1:
               Employee ft_employee = new FullTimeEmployee();
-              while (true) {
-                System.out.print("Enter ID (Form: IDxxxx): ");
-                scanner.nextLine();
-                String id = scanner.nextLine();
-
-                if (ft_employee.setId(id)) {
-                  System.out.println("Valid ID!");
-                  break;
-                }
-                System.out.println("Invalid ID! Please enter again.");
-              }
-
-              while (true) {
-                System.out.print("Enter name: ");
-                String name = scanner.nextLine();
-
-                if (ft_employee.setName(name)) {
-                  System.out.println("Valid Name!");
-                  break;
-                }
-                System.out.println("Invalid Name! Please enter again.");
-              }
+              
+              ft_employee.inputId(scanner);
+              ft_employee.inputName(scanner);
 
               System.out.print("Hire year of the employee: ");
               ft_employee.setHireYear(scanner.nextInt());
@@ -94,28 +75,9 @@ public class Main {
               break;
             case 2:
               Employee manager = new Manager();
-              while (true) {
-                System.out.print("Enter ID (Form: IDxxxx): ");
-                scanner.nextLine();
-                String id = scanner.nextLine();
 
-                if (manager.setId(id)) {
-                  System.out.println("Valid ID!");
-                  break;
-                }
-                System.out.println("Invalid ID! Please enter again.");
-              }
-
-              while (true) {
-                System.out.print("Enter name: ");
-                String name = scanner.nextLine();
-
-                if (manager.setName(name)) {
-                  System.out.println("Valid Name!");
-                  break;
-                }
-                System.out.println("Invalid Name! Please enter again.");
-              }
+              manager.inputId(scanner);
+              manager.inputName(scanner);
 
               System.out.print("Hire year of the employee: ");
               manager.setHireYear(scanner.nextInt());
@@ -128,28 +90,9 @@ public class Main {
               break;
             case 3:
               PartTimeEmployee pt_employee = new PartTimeEmployee();
-              while (true) {
-                System.out.print("Enter ID (Form: IDxxxx): ");
-                scanner.nextLine();
-                String id = scanner.nextLine();
-
-                if (pt_employee.setId(id)) {
-                  System.out.println("Valid ID!");
-                  break;
-                }
-                System.out.println("Invalid ID! Please enter again.");
-              }
-
-              while (true) {
-                System.out.print("Enter name: ");
-                String name = scanner.nextLine();
-
-                if (pt_employee.setName(name)) {
-                  System.out.println("Valid Name!");
-                  break;
-                }
-                System.out.println("Invalid Name! Please enter again.");
-              }
+              
+              pt_employee.inputId(scanner);
+              pt_employee.inputName(scanner);
 
               System.out.print("Hire year of the employee: ");
               pt_employee.setHireYear(scanner.nextInt());

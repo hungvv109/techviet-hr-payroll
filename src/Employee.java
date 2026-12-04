@@ -1,4 +1,6 @@
-public abstract class Employee implements Taxable {
+import java.util.Scanner;
+
+public abstract class Employee extends Company implements Taxable {
 
   private String id; // ID0001, ID0100, ID0099
   private String name;
@@ -28,11 +30,25 @@ public abstract class Employee implements Taxable {
 
   public boolean setId(String id) {
     id = id.trim();
-    if (id.matches("^ID[0-9]{4}$")) {
+    if (id.matches("^ID[0-9]{4}$") && checkDuplicateId(id)) {
       this.id = id;
       return true;
     }
     return false;
+  }
+
+  public void inputId(Scanner scanner) {
+    while (true) {
+      System.out.print("Enter ID (Form: IDxxxx): ");
+      scanner.nextLine();
+      String id = scanner.next();
+
+      if (setId(id)) {
+        System.out.println("Valid ID!");
+        break;
+      }
+      System.out.println("Invalid ID! Please enter again.");
+    }
   }
 
   public String getName() {
@@ -46,6 +62,20 @@ public abstract class Employee implements Taxable {
       return true;
     }
     return false;
+  }
+
+  public void inputName(Scanner scanner) {
+    while (true) {
+      System.out.print("Enter name: ");
+      scanner.next();
+      String name = scanner.nextLine();
+
+      if (setName(name)) {
+        System.out.println("Valid Name!");
+        break;
+      }
+      System.out.println("Invalid Name! Please enter again.");
+    }
   }
 
   public int getHireYear() {
